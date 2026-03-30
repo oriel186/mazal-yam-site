@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Mazal Yam">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0c7d8"/>
+      <stop offset="50%" stop-color="#c46f95"/>
+      <stop offset="100%" stop-color="#7a294f"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8ccfd8"/>
+      <stop offset="100%" stop-color="#f1d8b2"/>
+    </linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="105" fill="#fff" stroke="#f1e8df" stroke-width="2"/>
+  <path d="M38 112 C70 80, 120 80, 182 112" fill="none" stroke="url(#g2)" stroke-width="5" stroke-linecap="round"/>
+  <text x="110" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="url(#g1)">Mazal Yam</text>
+  <text x="110" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#9a7a8a">PAREOS &amp; JUPES</text>
+</svg>

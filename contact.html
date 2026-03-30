@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Contact & Demande personnalisée</h1>
+    <p id="contactFlash" class="flash hidden"></p>
+
+    <div class="grid grid-2">
+      <article class="card card-body">
+        <h2>Contact client</h2>
+        <form id="contactForm" class="field" style="gap:.8rem;">
+          <input class="input" name="name" placeholder="Nom" required>
+          <input class="input" type="email" name="email" placeholder="Email" required>
+          <input class="input" name="subject" placeholder="Sujet" required>
+          <textarea name="message" rows="5" placeholder="Message" required></textarea>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </article>
+
+      <article class="card card-body">
+        <h2>Faire une demande</h2>
+        <p class="muted">Posez une question libre: stock, taille, personnalisation, conseil style.</p>
+        <form id="customRequestForm" class="field" style="gap:.8rem;">
+          <textarea name="customRequest" rows="8" placeholder="Ex: Je cherche un ensemble pour shooting plage en bleu marine..." required></textarea>
+          <button class="btn btn-outline" type="submit">Envoyer ma demande</button>
+        </form>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
+
+
+
+
+
+

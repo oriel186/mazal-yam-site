@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Connexion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <article class="card card-body" style="max-width:520px;margin:0 auto;">
+      <h1 class="section-title">Connexion</h1>
+      <p id="loginFlash" class="flash hidden"></p>
+      <form id="loginForm" class="field" style="gap:.8rem;">
+        <input class="input" type="email" name="email" placeholder="Email" required>
+        <input class="input" type="password" name="password" placeholder="Mot de passe" required>
+        <button class="btn btn-primary" type="submit">Se connecter</button>
+      </form>
+      <p class="muted">Pas encore de compte ? <a href="register.html" style="color:var(--primary);">S'inscrire</a></p>
+    </article>
+  </main>
+</body>
+</html>
+
+
+
+
+
+

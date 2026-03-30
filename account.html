@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Mon compte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="account">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Mon compte</h1>
+    <p id="accountFlash" class="flash hidden"></p>
+
+    <section id="accountGate" class="card card-body hidden" style="max-width:560px;">
+      <p>Vous devez être connecté pour accéder à votre espace client.</p>
+      <a href="login.html" class="btn btn-primary">Se connecter</a>
+    </section>
+
+    <div id="accountContent" class="hidden">
+      <div class="grid grid-2">
+        <article class="card card-body">
+          <h2>Informations personnelles</h2>
+          <form id="accountInfoForm" class="form-grid">
+            <div class="field"><label>Prénom</label><input class="input" name="firstName"></div>
+            <div class="field"><label>Nom</label><input class="input" name="lastName"></div>
+            <div class="field"><label>Email</label><input class="input" name="email" type="email"></div>
+            <div class="field"><label>Téléphone</label><input class="input" name="phone"></div>
+            <div class="field" style="grid-column:1/-1;"><label>Adresse</label><textarea name="address" rows="3"></textarea></div>
+            <div style="grid-column:1/-1;"><button class="btn btn-primary" type="submit">Modifier mes infos</button></div>
+          </form>
+        </article>
+
+        <article class="card card-body">
+          <h2>Historique des commandes</h2>
+          <div id="accountOrders"></div>
+        </article>
+      </div>
+
+      <article class="card card-body" style="margin-top:1rem;">
+        <h2>Envoyer un message lié à une commande</h2>
+        <form id="orderSupportForm" class="field" style="gap:.8rem;max-width:700px;">
+          <select id="supportOrderId" name="orderId"></select>
+          <textarea name="message" rows="4" placeholder="Ex: Je souhaite modifier l'adresse de livraison de ma commande..."></textarea>
+          <button class="btn btn-outline" type="submit">Envoyer au support</button>
+        </form>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
+
+
+
+
+
+

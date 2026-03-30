@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <p class="pill" style="margin-bottom:.8rem;background:var(--accent-soft);color:#7e4e39;">Collection Resort 2026</p>
+        <h1>L'elegance balneaire haut de gamme pour une clientele exigeante</h1>
+        <p>Mazal Yam propose des tenues de bain premium, des coupes valorisantes et des finitions impeccables pour une image de marque feminine, moderne et credible en presentation client.</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <a href="catalog.html" class="btn btn-primary">Voir la collection</a>
+          <a href="contact.html" class="btn btn-outline">Demande personnalisee</a>
+        </div>
+        <div class="grid grid-3" style="margin-top:1.1rem;">
+          <article class="summary"><strong>+2 300</strong><br><span class="muted">Commandes de demo</span></article>
+          <article class="summary"><strong>4.9/5</strong><br><span class="muted">Avis clients</span></article>
+          <article class="summary"><strong>48h</strong><br><span class="muted">Livraison express</span></article>
+        </div>
+      </div>
+      <article class="hero-card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=80" alt="Collection Mazal Yam">
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Produits signatures</h2>
+        <div id="featuredProducts" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Une experience premium de bout en bout</h2>
+        <div class="grid grid-3">
+          <article class="card card-body">
+            <h3>Design couture</h3>
+            <p class="muted">Lignes modernes, maintien premium, silhouettes travaillees pour sublimer chaque morphologie.</p>
+          </article>
+          <article class="card card-body">
+            <h3>Qualite textile</h3>
+            <p class="muted">Matiere resistance UV, sel et chlore, pour conserver l'eclat et la tenue au fil des saisons.</p>
+          </article>
+          <article class="card card-body">
+            <h3>Conversion optimisee</h3>
+            <p class="muted">Parcours e-commerce complet avec panier, checkout, paiement simule et espace client integre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Avis des clientes</h2>
+        <ul id="reviewsWrap" class="grid grid-3 list-clean"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>Mazal Yam © 2026</span>
+      <span>Demo e-commerce premium</span>
+      <a href="admin/login.html">Acces Admin</a>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+
+

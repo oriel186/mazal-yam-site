@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Checkout</h1>
+    <p id="checkoutFlash" class="flash hidden"></p>
+    <div class="grid grid-2">
+      <form id="checkoutForm" class="card card-body">
+        <div class="form-grid">
+          <div class="field"><label>Prénom</label><input class="input" name="firstName" required></div>
+          <div class="field"><label>Nom</label><input class="input" name="lastName" required></div>
+          <div class="field"><label>Email</label><input class="input" name="email" type="email" required></div>
+          <div class="field"><label>Téléphone</label><input class="input" name="phone" required></div>
+        </div>
+        <div class="field" style="margin-top:.8rem;"><label>Adresse</label><textarea name="address" rows="3" required></textarea></div>
+        <div class="field" style="margin-top:.8rem;"><label>Mode de livraison</label><select name="shipping"></select></div>
+        <button class="btn btn-primary" type="submit" style="margin-top:1rem;">Continuer vers paiement</button>
+      </form>
+
+      <aside class="card card-body">
+        <h2>Résumé de commande</h2>
+        <div id="checkoutRecap" class="summary"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap"><span>Mazal Yam © 2026</span><a href="admin/login.html">Accès Admin</a></div>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+

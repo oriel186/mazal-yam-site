@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazal Yam - Inscription</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="register">
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" onerror="this.style.display='none'" src="assets/img/logo-mazal-yam.svg" alt="Logo Mazal Yam"><span class="brand-text">Mazal Yam</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="catalog.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="cart.html" class="btn btn-outline btn-small">Panier <span class="badge" id="cartCount">0</span></a>
+        <div id="headerUserArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <article class="card card-body" style="max-width:760px;margin:0 auto;">
+      <h1 class="section-title">Créer un compte</h1>
+      <p id="registerFlash" class="flash hidden"></p>
+      <form id="registerForm" class="form-grid">
+        <div class="field"><label>Prénom</label><input class="input" name="firstName" required></div>
+        <div class="field"><label>Nom</label><input class="input" name="lastName" required></div>
+        <div class="field"><label>Email</label><input class="input" type="email" name="email" required></div>
+        <div class="field"><label>Téléphone</label><input class="input" name="phone" required></div>
+        <div class="field" style="grid-column:1/-1;"><label>Adresse</label><textarea name="address" rows="3" required></textarea></div>
+        <div class="field" style="grid-column:1/-1;"><label>Mot de passe</label><input class="input" type="password" name="password" required></div>
+        <div style="grid-column:1/-1;"><button class="btn btn-primary" type="submit">S'inscrire</button></div>
+      </form>
+    </article>
+  </main>
+</body>
+</html>
+
+
+
+
+
+
